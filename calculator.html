@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Formula Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <span class="brand-icon">Φ</span>
+        Physics Formula Hub
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="mechanics.html">Mechanics</a>
+        <a href="electricity.html">Electricity</a>
+        <a href="optics.html">Optics</a>
+        <a class="active" href="calculator.html">Calculator</a>
+    </nav>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-title">
+        <p class="eyebrow">PRACTICE TOOL</p>
+        <h1>Physics Formula Calculator</h1>
+        <p>Select a formula and enter values to calculate the result.</p>
+    </div>
+
+    <section class="calculator-panel">
+
+        <div class="calculator-intro">
+            <span class="calculator-icon">∑</span>
+            <h2>Quick Calculator</h2>
+            <p>Enter the required values below.</p>
+        </div>
+
+        <form id="physicsForm">
+
+            <label for="formula">Select Formula:</label>
+
+            <select id="formula" name="formula">
+                <option value="force">Force (F = m × a)</option>
+                <option value="speed">Speed (v = d / t)</option>
+                <option value="kinetic">Kinetic Energy (KE = ½mv²)</option>
+                <option value="ohm">Voltage (V = I × R)</option>
+                <option value="power">Electric Power (P = V × I)</option>
+                <option value="wave">Wave Speed (v = f × λ)</option>
+            </select>
+
+            <div id="inputFields" class="input-grid">
+
+                <!-- Force Inputs -->
+                <div class="input-group" data-formula="force">
+                    <label for="mass">Mass (kg)</label>
+                    <input type="number" id="mass" name="mass"
+                           placeholder="Enter mass" min="0" step="any" required>
+
+                    <label for="acceleration">Acceleration (m/s²)</label>
+                    <input type="number" id="acceleration" name="acceleration"
+                           placeholder="Enter acceleration" min="0" step="any" required>
+                </div>
+
+                <!-- Speed Inputs -->
+                <div class="input-group" data-formula="speed" hidden>
+                    <label for="distance">Distance (m)</label>
+                    <input type="number" id="distance" name="distance"
+                           placeholder="Enter distance" min="0" step="any">
+
+                    <label for="time">Time (s)</label>
+                    <input type="number" id="time" name="time"
+                           placeholder="Enter time" min="0" step="any">
+                </div>
+
+                <!-- Kinetic Energy Inputs -->
+                <div class="input-group" data-formula="kinetic" hidden>
+                    <label for="mass-kinetic">Mass (kg)</label>
+                    <input type="number" id="mass-kinetic" name="mass-kinetic"
+                           placeholder="Enter mass" min="0" step="any">
+
+                    <label for="velocity">Velocity (m/s)</label>
+                    <input type="number" id="velocity" name="velocity"
+                           placeholder="Enter velocity" min="0" step="any">
+                </div>
+
+                <!-- Voltage Inputs -->
+                <div class="input-group" data-formula="ohm" hidden>
+                    <label for="current-ohm">Current (A)</label>
+                    <input type="number" id="current-ohm" name="current-ohm"
+                           placeholder="Enter current" min="0" step="any">
+
+                    <label for="resistance">Resistance (Ω)</label>
+                    <input type="number" id="resistance" name="resistance"
+                           placeholder="Enter resistance" min="0" step="any">
+                </div>
+
+                <!-- Electric Power Inputs -->
+                <div class="input-group" data-formula="power" hidden>
+                    <label for="voltage">Voltage (V)</label>
+                    <input type="number" id="voltage" name="voltage"
+                           placeholder="Enter voltage" min="0" step="any">
+
+                    <label for="current-power">Current (A)</label>
+                    <input type="number" id="current-power" name="current-power"
+                           placeholder="Enter current" min="0" step="any">
+                </div>
+
+                <!-- Wave Speed Inputs -->
+                <div class="input-group" data-formula="wave" hidden>
+                    <label for="frequency">Frequency (Hz)</label>
+                    <input type="number" id="frequency" name="frequency"
+                           placeholder="Enter frequency" min="0" step="any">
+
+                    <label for="wavelength">Wavelength (m)</label>
+                    <input type="number" id="wavelength" name="wavelength"
+                           placeholder="Enter wavelength" min="0" step="any">
+                </div>
+
+            </div>
+
+            <button class="btn primary calculate-btn" type="submit">
+                Calculate Result
+            </button>
+
+            <button class="btn secondary reset-btn" type="reset">
+                Reset
+            </button>
+
+            <p id="result" class="result" aria-live="polite">
+                Your answer will appear here.
+            </p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <span>Physics Formula Hub • Shubh Gupta</span>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="mechanics.html">Mechanics</a>
+        <a href="electricity.html">Electricity</a>
+        <a href="optics.html">Optics</a>
+        <a href="calculator.html">Calculator</a>
+    </nav>
+</footer>
+
+</body>
+</html>

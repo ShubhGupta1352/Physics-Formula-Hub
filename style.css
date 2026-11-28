@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F8E7C9;
+    color: #243047;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER AND NAVIGATION
+============================== */
+
+.site-header {
+    background: #064E3B;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    color: #fca311;
+    font-size: 28px;
+    margin-right: 8px;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    color: #e5eaf3;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.site-header nav a:hover,
+.site-header nav a.active {
+    color: #fca311;
+}
+
+/* ==============================
+   MAIN PAGE
+============================== */
+
+.page-wrap {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #e58a00;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-title h1 {
+    font-size: 34px;
+    color: #14213d;
+    margin: 10px 0;
+}
+
+.page-title p {
+    color: #65728a;
+}
+
+/* ==============================
+   CALCULATOR PANEL
+============================== */
+
+.calculator-panel {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(20, 33, 61, 0.10);
+}
+
+.calculator-intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.calculator-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #fff1d8;
+    color: #e58a00;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.calculator-intro h2 {
+    color: #14213d;
+    font-size: 25px;
+}
+
+.calculator-intro p {
+    color: #758198;
+    margin-top: 5px;
+}
+
+/* ==============================
+   FORM AND INPUT BOXES
+============================== */
+
+#physicsForm label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+    color: #263653;
+}
+
+#physicsForm select,
+#physicsForm input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd3e0;
+    border-radius: 7px;
+    font-size: 15px;
+    background: #ffffff;
+    color: #243047;
+    outline: none;
+    transition: 0.3s;
+}
+
+#physicsForm select:focus,
+#physicsForm input:focus {
+    border-color: #2878d0;
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, 0.12);
+}
+
+.input-grid {
+    margin-top: 15px;
+}
+
+.input-group[hidden] {
+    display: none;
+}
+
+.input-group input {
+    margin-bottom: 10px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.calculate-btn {
+    background: #14213d;
+    color: white;
+    margin-right: 8px;
+}
+
+.calculate-btn:hover {
+    background: #25416e;
+    transform: translateY(-2px);
+}
+
+.reset-btn {
+    background: #e8edf5;
+    color: #243047;
+}
+
+.reset-btn:hover {
+    background: #d4ddeb;
+}
+
+/* ==============================
+   RESULT BOX
+============================== */
+
+.result {
+    background: #edf5ff;
+    border-left: 4px solid #2878d0;
+    padding: 17px;
+    margin-top: 25px;
+    border-radius: 6px;
+    color: #14213d;
+    font-weight: bold;
+    min-height: 55px;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: #064E3B;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 60px;
+}
+
+footer nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+footer nav a {
+    color: #e5eaf3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer nav a:hover {
+    color: #fca311;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .site-header nav {
+        justify-content: center;
+    }
+
+    .page-title h1 {
+        font-size: 27px;
+    }
+
+    .calculator-panel {
+        padding: 22px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .page-wrap {
+        width: 94%;
+    }
+
+    .site-header nav {
+        gap: 12px;
+    }
+
+    .site-header nav a {
+        font-size: 13px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-right: 0;
+    }
+}
